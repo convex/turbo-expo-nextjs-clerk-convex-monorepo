@@ -29,7 +29,7 @@
     "@eslint/eslintrc": "3.3.7",
     "@tailwindcss/forms": "0.5.11",
     "@tailwindcss/postcss": "4.2.4",
-    "@types/node": "25.6.0",
+    "@types/node": "25.9.13",
     "@types/react": "19.2.14",
     "@types/react-dom": "19.2.3",
     "eslint": "9.39.5",
