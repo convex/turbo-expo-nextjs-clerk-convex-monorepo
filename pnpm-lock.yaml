@@ -100,8 +100,8 @@ importers:
         specifier: 19.2.14
         version: 19.2.14
       '@types/react-test-renderer':
-        specifier: 19.1.0
-        version: 19.1.0
+        specifier: 19.3.1
+        version: 19.3.1
       jest:
         specifier: 29.7.0
         version: 29.7.0(@types/node@25.9.13)(babel-plugin-macros@3.1.0)
@@ -3456,8 +3456,8 @@ packages:
     peerDependencies:
       '@types/react': ^19.2.0
 
-  '@types/react-test-renderer@19.1.0':
-    resolution: {integrity: sha512-XD0WZrHqjNrxA/MaR9O22w/RNidWR9YZmBdRGI7wcnWGrv/3dA8wKCJ8m63Sn+tLJhcjmuhOi629N66W6kgWzQ==}
+  '@types/react-test-renderer@19.3.1':
+    resolution: {integrity: sha512-9AwMfeBOcXsN5kC4oAauNTOKEwqLHtc69tkJC2CihQ5fCELDwzfQvookvtyaxm6i+vc5LLD0V5OLB8arzY8Smw==}
 
   '@types/react@19.2.14':
     resolution: {integrity: sha512-ilcTH/UniCkMdtexkoCN0bI7pMcJDvmQFPvuPvmEaYA/NSfFTAgdUSLAoVjaRJm7+6PvcM+q1zYOwS4wTYMF9w==}
@@ -11957,7 +11957,7 @@ snapshots:
     dependencies:
       '@types/react': 19.2.14
 
-  '@types/react-test-renderer@19.1.0':
+  '@types/react-test-renderer@19.3.1':
     dependencies:
       '@types/react': 19.2.14
 
