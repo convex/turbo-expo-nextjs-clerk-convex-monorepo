@@ -201,7 +201,7 @@ importers:
         version: 1.51.2(@clerk/clerk-react@5.61.12(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(@clerk/react@6.22.2(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(bufferutil@4.2.0)(react@19.2.5)(utf-8-validate@6.1.0)
       openai:
         specifier: ^6.34.0
-        version: 6.34.0(ws@8.23.3(bufferutil@4.2.0)(utf-8-validate@6.1.0))(zod@4.3.6)
+        version: 6.49.0(ws@8.23.3(bufferutil@4.2.0)(utf-8-validate@6.1.0))(zod@4.3.6)
     devDependencies:
       typescript:
         specifier: 6.0.3
@@ -6544,13 +6544,21 @@ packages:
     resolution: {integrity: sha512-7x81NCL719oNbsq/3mh+hVrAWmFuEYUqrq/Iw3kUzH8ReypT9QQ0BLoJS7/G9k6N81XjW4qHWtjWwe/9eLy1EQ==}
     engines: {node: '>=12'}
 
-  openai@6.34.0:
-    resolution: {integrity: sha512-yEr2jdGf4tVFYG6ohmr3pF6VJuveP0EA/sS8TBx+4Eq5NT10alu5zg2dmxMXMgqpihRDQlFGpRt2XwsGj+Fyxw==}
-    hasBin: true
+  openai@6.49.0:
+    resolution: {integrity: sha512-aYCc0C6L864eR6WSYIwQGyXriw/nIyZx0ObvhzOEVuk0zoBDpynjSbrionWI7q65B5H8jJX0DXR9snEzM6bfPg==}
     peerDependencies:
+      '@aws-sdk/credential-provider-node': '>=3.972.0 <4'
+      '@smithy/hash-node': '>=4.3.0 <5'
+      '@smithy/signature-v4': '>=5.4.0 <6'
       ws: ^8.18.0
       zod: ^3.25 || ^4.0
     peerDependenciesMeta:
+      '@aws-sdk/credential-provider-node':
+        optional: true
+      '@smithy/hash-node':
+        optional: true
+      '@smithy/signature-v4':
+        optional: true
       ws:
         optional: true
       zod:
@@ -15930,7 +15938,7 @@ snapshots:
       is-docker: 2.2.1
       is-wsl: 2.2.0
 
-  openai@6.34.0(ws@8.23.3(bufferutil@4.2.0)(utf-8-validate@6.1.0))(zod@4.3.6):
+  openai@6.49.0(ws@8.23.3(bufferutil@4.2.0)(utf-8-validate@6.1.0))(zod@4.3.6):
     optionalDependencies:
       ws: 8.23.3(bufferutil@4.2.0)(utf-8-validate@6.1.0)
       zod: 4.3.6
