@@ -9,7 +9,7 @@
     "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\" --ignore-path .gitignore"
   },
   "devDependencies": {
-    "prettier": "3.8.3",
+    "prettier": "3.10.3",
     "turbo": "2.9.6"
   },
   "engines": {
