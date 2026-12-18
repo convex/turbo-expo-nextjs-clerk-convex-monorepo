@@ -46,7 +46,7 @@ importers:
         version: 55.0.17(expo@55.0.32)(react-native@0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
       expo-router:
         specifier: ~55.0.13
-        version: 55.0.18(7391309302d4033052f515f1468c740c)
+        version: 55.0.18(62ea1aced7a55d440712d3ae3d9496f3)
       expo-secure-store:
         specifier: ~55.0.13
         version: 55.0.18(expo@55.0.32)
@@ -66,8 +66,8 @@ importers:
         specifier: 0.89.0
         version: 0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0)
       react-native-gesture-handler:
-        specifier: ~2.30.1
-        version: 2.30.1(react-native@0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
+        specifier: ~2.33.0
+        version: 2.33.1(react-native@0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
       react-native-keyboard-aware-scroll-view:
         specifier: ^0.9.5
         version: 0.9.5(react-native@0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))
@@ -6672,8 +6672,8 @@ packages:
   react-is@19.3.1:
     resolution: {integrity: sha512-RRieF6IyxQBkcK6pP8xOHprLTPW6QjRkbGdImtqNme+/hYVwCZkLQLdlZGOhUqXwkS9IEynaGvPJtv6XB/cz0Q==}
 
-  react-native-gesture-handler@2.30.1:
-    resolution: {integrity: sha512-xIUBDo5ktmJs++0fZlavQNvDEE4PsihWhSeJsJtoz4Q6p0MiTM9TgrTgfEgzRR36qGPytFoeq+ShLrVwGdpUdA==}
+  react-native-gesture-handler@2.33.1:
+    resolution: {integrity: sha512-oSRHDhvPGR7jVpnTfLHEPHLzfymBH3eMa65YuvgzzbIne+G0gx38HP6bK3+ufnf+z4oCHdefZMaI+RUIgIP1DQ==}
     peerDependencies:
       react: '*'
       react-native: '*'
@@ -9171,7 +9171,7 @@ snapshots:
       ws: 8.23.3(bufferutil@4.2.0)(utf-8-validate@6.1.0)
       zod: 3.25.76
     optionalDependencies:
-      expo-router: 55.0.18(7391309302d4033052f515f1468c740c)
+      expo-router: 55.0.18(62ea1aced7a55d440712d3ae3d9496f3)
       react-native: 0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0)
     transitivePeerDependencies:
       - '@expo/dom-webview'
@@ -9452,7 +9452,7 @@ snapshots:
       react: 19.2.0
     optionalDependencies:
       '@expo/metro-runtime': 55.0.10(@expo/dom-webview@55.0.5)(expo@55.0.32)(react-dom@19.2.0(react@19.2.0))(react-native@0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
-      expo-router: 55.0.18(7391309302d4033052f515f1468c740c)
+      expo-router: 55.0.18(62ea1aced7a55d440712d3ae3d9496f3)
       react-dom: 19.2.0(react@19.2.0)
       react-server-dom-webpack: 19.0.5(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(webpack@5.106.2)
     transitivePeerDependencies:
@@ -13421,7 +13421,7 @@ snapshots:
     optionalDependencies:
       react-native-worklets: 0.7.4(@babel/core@7.29.19)(react-native@0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
 
-  expo-router@55.0.18(7391309302d4033052f515f1468c740c):
+  expo-router@55.0.18(62ea1aced7a55d440712d3ae3d9496f3):
     dependencies:
       '@expo/log-box': 55.0.13(@expo/dom-webview@55.0.5)(expo@55.0.32)(react-native@0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
       '@expo/metro-runtime': 55.0.10(@expo/dom-webview@55.0.5)(expo@55.0.32)(react-dom@19.2.0(react@19.2.0))(react-native@0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
@@ -13459,7 +13459,7 @@ snapshots:
       vaul: 1.1.2(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
     optionalDependencies:
       react-dom: 19.2.0(react@19.2.0)
-      react-native-gesture-handler: 2.30.1(react-native@0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
+      react-native-gesture-handler: 2.33.1(react-native@0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
       react-native-reanimated: 4.2.1(react-native-worklets@0.7.4(@babel/core@7.29.19)(react-native@0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0))(react-native@0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
       react-native-web: 0.21.4(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       react-server-dom-webpack: 19.0.5(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(webpack@5.106.2)
@@ -15626,9 +15626,10 @@ snapshots:
 
   react-is@19.3.1: {}
 
-  react-native-gesture-handler@2.30.1(react-native@0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0):
+  react-native-gesture-handler@2.33.1(react-native@0.89.0(@babel/core@7.29.19)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0):
     dependencies:
       '@egjs/hammerjs': 2.0.17
+      '@types/react-test-renderer': 19.3.1
       hoist-non-react-statics: 3.3.2
       invariant: 2.2.4
       react: 19.2.0
