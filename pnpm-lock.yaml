@@ -46,7 +46,7 @@ importers:
         version: 55.0.17(expo@55.0.32)(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
       expo-router:
         specifier: ~55.0.13
-        version: 55.0.18(d2cbf5ae3846c1dc3c428e4def4d0f77)
+        version: 55.0.18(75a79f3f8b1045cb7a4c1a7ac3433a1d)
       expo-secure-store:
         specifier: ~55.0.13
         version: 55.0.18(expo@55.0.32)
@@ -72,8 +72,8 @@ importers:
         specifier: ^0.9.5
         version: 0.9.5(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))
       react-native-reanimated:
-        specifier: ~4.2.1
-        version: 4.2.1(react-native-worklets@0.7.4(@babel/core@7.29.20)(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0))(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
+        specifier: ~4.8.0
+        version: 4.8.1(react-native-worklets@0.7.4(@babel/core@7.29.20)(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0))(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
       react-native-responsive-fontsize:
         specifier: ^0.5.1
         version: 0.5.1(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))
@@ -6664,12 +6664,6 @@ packages:
     peerDependencies:
       react-native: '>=0.42.0'
 
-  react-native-is-edge-to-edge@1.2.1:
-    resolution: {integrity: sha512-FLbPWl/MyYQWz+KwqOZsSyj2JmLKglHatd3xLZWskXOpRaio4LfEDEz8E/A6uD8QoTHW6Aobw1jbEwK7KMgR7Q==}
-    peerDependencies:
-      react: '*'
-      react-native: '*'
-
   react-native-is-edge-to-edge@1.3.1:
     resolution: {integrity: sha512-NIXU/iT5+ORyCc7p0z2nnlkouYKX425vuU1OEm6bMMtWWR9yvb+Xg5AZmImTKoF9abxCPqrKC3rOZsKzUYgYZA==}
     peerDependencies:
@@ -6681,12 +6675,12 @@ packages:
     peerDependencies:
       react-native: '>=0.48.4'
 
-  react-native-reanimated@4.2.1:
-    resolution: {integrity: sha512-/NcHnZMyOvsD/wYXug/YqSKw90P9edN0kEPL5lP4PFf1aQ4F1V7MKe/E0tvfkXKIajy3Qocp5EiEnlcrK/+BZg==}
+  react-native-reanimated@4.8.1:
+    resolution: {integrity: sha512-QIyIixleMgdbM7+ZuEUlh6YPmfkszFxJ5TN14jXVNoqI6U5tgdH2AirTldnaMvYO/DUTLoySSL7FYxuFAPqElA==}
     peerDependencies:
       react: '*'
-      react-native: '*'
-      react-native-worklets: '>=0.7.0'
+      react-native: 0.87 - 0.89
+      react-native-worklets: 0.14.x
 
   react-native-responsive-fontsize@0.5.1:
     resolution: {integrity: sha512-G77iPzrf3BHxMxVm6G3Mw3vPImIdq+jLLXhYoOjWei6i9J3/jzUNUhNdRWvp49Csb5prhbVBLPM+pYZz+b3ESQ==}
@@ -9122,7 +9116,7 @@ snapshots:
       ws: 8.23.4(bufferutil@4.2.0)(utf-8-validate@6.1.0)
       zod: 3.25.76
     optionalDependencies:
-      expo-router: 55.0.18(d2cbf5ae3846c1dc3c428e4def4d0f77)
+      expo-router: 55.0.18(75a79f3f8b1045cb7a4c1a7ac3433a1d)
       react-native: 0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0)
     transitivePeerDependencies:
       - '@expo/dom-webview'
@@ -9403,7 +9397,7 @@ snapshots:
       react: 19.2.0
     optionalDependencies:
       '@expo/metro-runtime': 55.0.10(@expo/dom-webview@55.0.5)(expo@55.0.32)(react-dom@19.2.0(react@19.2.0))(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
-      expo-router: 55.0.18(d2cbf5ae3846c1dc3c428e4def4d0f77)
+      expo-router: 55.0.18(75a79f3f8b1045cb7a4c1a7ac3433a1d)
       react-dom: 19.2.0(react@19.2.0)
       react-server-dom-webpack: 19.0.5(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(webpack@5.106.2)
     transitivePeerDependencies:
@@ -13381,7 +13375,7 @@ snapshots:
     optionalDependencies:
       react-native-worklets: 0.7.4(@babel/core@7.29.20)(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
 
-  expo-router@55.0.18(d2cbf5ae3846c1dc3c428e4def4d0f77):
+  expo-router@55.0.18(75a79f3f8b1045cb7a4c1a7ac3433a1d):
     dependencies:
       '@expo/log-box': 55.0.13(@expo/dom-webview@55.0.5)(expo@55.0.32)(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
       '@expo/metro-runtime': 55.0.10(@expo/dom-webview@55.0.5)(expo@55.0.32)(react-dom@19.2.0(react@19.2.0))(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
@@ -13420,7 +13414,7 @@ snapshots:
     optionalDependencies:
       react-dom: 19.2.0(react@19.2.0)
       react-native-gesture-handler: 2.33.1(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
-      react-native-reanimated: 4.2.1(react-native-worklets@0.7.4(@babel/core@7.29.20)(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0))(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
+      react-native-reanimated: 4.8.1(react-native-worklets@0.7.4(@babel/core@7.29.20)(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0))(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
       react-native-web: 0.21.4(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
       react-server-dom-webpack: 19.0.5(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(webpack@5.106.2)
     transitivePeerDependencies:
@@ -15591,11 +15585,6 @@ snapshots:
     dependencies:
       react-native: 0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0)
 
-  react-native-is-edge-to-edge@1.2.1(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0):
-    dependencies:
-      react: 19.2.0
-      react-native: 0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0)
-
   react-native-is-edge-to-edge@1.3.1(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0):
     dependencies:
       react: 19.2.0
@@ -15607,13 +15596,13 @@ snapshots:
       react-native: 0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0)
       react-native-iphone-x-helper: 1.3.1(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))
 
-  react-native-reanimated@4.2.1(react-native-worklets@0.7.4(@babel/core@7.29.20)(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0))(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0):
+  react-native-reanimated@4.8.1(react-native-worklets@0.7.4(@babel/core@7.29.20)(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0))(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0):
     dependencies:
       react: 19.2.0
       react-native: 0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0)
-      react-native-is-edge-to-edge: 1.2.1(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
+      react-native-is-edge-to-edge: 1.3.1(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
       react-native-worklets: 0.7.4(@babel/core@7.29.20)(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0))(react@19.2.0)
-      semver: 7.7.3
+      semver: 7.8.6
 
   react-native-responsive-fontsize@0.5.1(react-native@0.89.1(@babel/core@7.29.20)(@types/react@19.2.14)(bufferutil@4.2.0)(react@19.2.0)(utf-8-validate@6.1.0)):
     dependencies:
