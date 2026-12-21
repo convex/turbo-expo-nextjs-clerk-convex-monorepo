@@ -143,7 +143,7 @@ importers:
         version: 0.7.1
       convex:
         specifier: ^1.35.1
-        version: 1.51.2(@clerk/clerk-react@5.61.12(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(@clerk/react@6.22.4(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(bufferutil@4.2.0)(react@19.2.5)(utf-8-validate@6.1.0)
+        version: 1.52.0(@clerk/clerk-react@5.61.12(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(@clerk/react@6.22.4(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(bufferutil@4.2.0)(react@19.2.5)(utf-8-validate@6.1.0)
       lucide-react:
         specifier: ^1.8.0
         version: 1.94.0(@types/react@19.2.14)(react@19.2.5)
@@ -198,7 +198,7 @@ importers:
     dependencies:
       convex:
         specifier: ^1.35.1
-        version: 1.51.2(@clerk/clerk-react@5.61.12(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(@clerk/react@6.22.4(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(bufferutil@4.2.0)(react@19.2.5)(utf-8-validate@6.1.0)
+        version: 1.52.0(@clerk/clerk-react@5.61.12(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(@clerk/react@6.22.4(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(bufferutil@4.2.0)(react@19.2.5)(utf-8-validate@6.1.0)
       openai:
         specifier: ^6.34.0
         version: 6.49.0(ws@8.23.4(bufferutil@4.2.0)(utf-8-validate@6.1.0))(zod@4.3.6)
@@ -4055,6 +4055,11 @@ packages:
     engines: {node: '>=6.0.0'}
     hasBin: true
 
+  baseline-browser-mapping@2.11.46:
+    resolution: {integrity: sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==}
+    engines: {node: '>=6.0.0'}
+    hasBin: true
+
   better-opn@3.0.2:
     resolution: {integrity: sha512-aVNobHnJqLiUelTaHat9DZ1qM2w0C0Eym4LPI/3JxOnSokGVdsl1T1kN7TFvsEAD8G47A6VKQ0TVHqbBnYMJlQ==}
     engines: {node: '>=12.0.0'}
@@ -4096,6 +4101,11 @@ packages:
 
   browserslist@4.29.6:
     resolution: {integrity: sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==}
+    engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
+    hasBin: true
+
+  browserslist@4.30.0:
+    resolution: {integrity: sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==}
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
@@ -4313,8 +4323,8 @@ packages:
   convert-source-map@2.0.0:
     resolution: {integrity: sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==}
 
-  convex@1.51.2:
-    resolution: {integrity: sha512-FHTW+yxQ8NLTMmEup04gx1tQ+RXizHGmXETTT4w5zSAbrYixBIb3mw7rEFokTQSE/xp9JJbzNjJaAisGC9oxNw==}
+  convex@1.52.0:
+    resolution: {integrity: sha512-2EXZvzLKsXIXqe9nA+1P51aDBw4E1pKIaR6MxrkwVQyqcXpei/6xY804Js60smYjX+bregNbL3LN64OQWyHuHw==}
     engines: {node: '>=22.0.0', npm: '>=7.0.0'}
     hasBin: true
     peerDependencies:
@@ -4528,6 +4538,9 @@ packages:
 
   electron-to-chromium@1.5.502:
     resolution: {integrity: sha512-mqv/yBd8LSKEYWH0Nbn4LvRLsb6AKTo/0EaUYQDG8Jv+UF5e94eHNka+gpf8IBQbftXiYe3l/yEn9mBCcN4X5w==}
+
+  electron-to-chromium@1.5.513:
+    resolution: {integrity: sha512-JVZ/CPo464h3W7kSoNzxEa4ddkBcHN+7g7Fb0TggXL/pWBDrAVqs01AH3eYrvUIsRxARl05Y2C42QYVVqFgYvA==}
 
   emittery@0.13.1:
     resolution: {integrity: sha512-DeWwawk6r5yR9jFgnDKYt4sLS0LmHJJi3ZOnb5/JdbYwj3nW+FxQnHIjhBKz8YLC7oRNPVM9NQ47I3CVx34eqQ==}
@@ -6287,6 +6300,10 @@ packages:
 
   node-releases@2.0.67:
     resolution: {integrity: sha512-qgSZT38oj+YV4qyFmdPQEGRFQRP1l8a0wccOECrcrdGl9KldZlCXrEz7uOviThiOWR1KyqiQYeLrf7M9xRi1bg==}
+    engines: {node: '>=18'}
+
+  node-releases@2.0.70:
+    resolution: {integrity: sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==}
     engines: {node: '>=18'}
 
   normalize-path@3.0.0:
@@ -12393,6 +12410,9 @@ snapshots:
 
   baseline-browser-mapping@2.11.45: {}
 
+  baseline-browser-mapping@2.11.46:
+    optional: true
+
   better-opn@3.0.2:
     dependencies:
       open: 8.4.2
@@ -12443,6 +12463,15 @@ snapshots:
       electron-to-chromium: 1.5.502
       node-releases: 2.0.67
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
+
+  browserslist@4.30.0:
+    dependencies:
+      baseline-browser-mapping: 2.11.46
+      caniuse-lite: 1.0.30001835
+      electron-to-chromium: 1.5.513
+      node-releases: 2.0.70
+      update-browserslist-db: 1.4.0(browserslist@4.30.0)
+    optional: true
 
   bs58@4.0.1:
     dependencies:
@@ -12661,7 +12690,7 @@ snapshots:
 
   convert-source-map@2.0.0: {}
 
-  convex@1.51.2(@clerk/clerk-react@5.61.12(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(@clerk/react@6.22.4(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(bufferutil@4.2.0)(react@19.2.5)(utf-8-validate@6.1.0):
+  convex@1.52.0(@clerk/clerk-react@5.61.12(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(@clerk/react@6.22.4(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(bufferutil@4.2.0)(react@19.2.5)(utf-8-validate@6.1.0):
     dependencies:
       esbuild: 0.27.0
       prettier: 3.10.3
@@ -12848,6 +12877,9 @@ snapshots:
   ee-first@1.1.1: {}
 
   electron-to-chromium@1.5.502: {}
+
+  electron-to-chromium@1.5.513:
+    optional: true
 
   emittery@0.13.1: {}
 
@@ -15217,6 +15249,9 @@ snapshots:
 
   node-releases@2.0.67: {}
 
+  node-releases@2.0.70:
+    optional: true
+
   normalize-path@3.0.0: {}
 
   npm-package-arg@11.0.3:
@@ -16573,6 +16608,13 @@ snapshots:
       escalade: 3.2.0
       picocolors: 1.1.1
 
+  update-browserslist-db@1.4.0(browserslist@4.30.0):
+    dependencies:
+      browserslist: 4.30.0
+      escalade: 3.2.0
+      picocolors: 1.1.1
+    optional: true
+
   uri-js@4.4.1:
     dependencies:
       punycode: 2.3.1
@@ -16717,7 +16759,7 @@ snapshots:
       '@webassemblyjs/wasm-parser': 1.14.1
       acorn: 8.19.2
       acorn-import-phases: 1.0.4(acorn@8.19.2)
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       chrome-trace-event: 1.0.4
       enhanced-resolve: 5.27.3
       es-module-lexer: 2.3.2
