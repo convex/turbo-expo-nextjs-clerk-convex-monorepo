@@ -119,7 +119,7 @@ importers:
     dependencies:
       '@clerk/nextjs':
         specifier: ^7.2.3
-        version: 7.15.1(next@16.5.3(@types/node@25.9.13)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
+        version: 7.15.2(next@16.5.3(@types/node@25.9.13)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       '@headlessui/react':
         specifier: ^2.2.10
         version: 2.2.10(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
@@ -907,8 +907,8 @@ packages:
     resolution: {integrity: sha512-HMQ0F0iWHOdyMSK6oGD+qHKFqfnqPR5oY8oTAMVrePy1XDvUXhJZ9RyBYRnTaCqXS79/TGP66BdLG5SkevbmLw==}
     engines: {node: '>=18.17.0'}
 
-  '@clerk/mosaic@0.22.0':
-    resolution: {integrity: sha512-KrBxWk6oFQQA44JvrXFekC2+x1l88bs/d1Qcksmy9wLcSFhowGjL+bjYZmqJd5Z1d39u5/sFCUJEi6e9EBSkrQ==}
+  '@clerk/mosaic@0.23.0':
+    resolution: {integrity: sha512-sNBnXn26GKR6Kxk1c2tROj4TfOTh5wO9fLoRnVO2uG2pbQmhfJx8qrXfmZtD5pfl4D9mEr+X92te03OeYc0axw==}
     engines: {node: '>=20.9.0'}
     peerDependencies:
       react: ^18.0.0 || ~19.0.3 || ~19.1.4 || ~19.2.3 || ~19.3.0-0
@@ -921,8 +921,8 @@ packages:
       react: ^18.0.0 || ~19.0.3 || ~19.1.4 || ~19.2.3 || ~19.3.0-0
       react-dom: ^18.0.0 || ~19.0.3 || ~19.1.4 || ~19.2.3 || ~19.3.0-0
 
-  '@clerk/nextjs@7.15.1':
-    resolution: {integrity: sha512-nNxBtLdXW1PIbVR90sZaE1Qura2z9/98VMhVNflOjqZ8Dsd5lGPB5uxEdUMtxwt1Ikuq7YKLFvaMxvRNUvVCVQ==}
+  '@clerk/nextjs@7.15.2':
+    resolution: {integrity: sha512-k0VTy0DkBeeYQ7GrCe+vwKwvQEzheXHNTzToy6TzPhjNrkc9dKS0z+MqlTLJRs45e5y3OXzI7ur4G9W/FNjPsg==}
     engines: {node: '>=20.9.0'}
     peerDependencies:
       next: ^15.2.8 || ^15.3.8 || ^15.4.10 || ^15.5.9 || ^15.6.0-0 || ^16.0.10 || ^16.1.0-0
@@ -8782,7 +8782,7 @@ snapshots:
       - react
       - react-dom
 
-  '@clerk/mosaic@0.22.0(react-dom@19.2.5(react@19.2.5))(react@19.2.5)':
+  '@clerk/mosaic@0.23.0(react-dom@19.2.5(react@19.2.5))(react@19.2.5)':
     dependencies:
       '@clerk/shared': 4.55.0(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       '@floating-ui/react': 0.27.20(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
@@ -8796,10 +8796,10 @@ snapshots:
       react: 19.2.5
       react-dom: 19.2.5(react@19.2.5)
 
-  '@clerk/nextjs@7.15.1(next@16.5.3(@types/node@25.9.13)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)':
+  '@clerk/nextjs@7.15.2(next@16.5.3(@types/node@25.9.13)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)':
     dependencies:
       '@clerk/backend': 3.41.0(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
-      '@clerk/mosaic': 0.22.0(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
+      '@clerk/mosaic': 0.23.0(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       '@clerk/react': 6.22.4(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       '@clerk/shared': 4.55.0(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
       next: 16.5.3(@types/node@25.9.13)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
