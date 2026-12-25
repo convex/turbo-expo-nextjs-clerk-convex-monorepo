@@ -19,5 +19,5 @@
     "apps/*",
     "packages/*"
   ],
-  "packageManager": "pnpm@10.34.10"
+  "packageManager": "pnpm@12.30.1"
 }
