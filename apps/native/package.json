@@ -27,7 +27,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-native": "0.89.1",
-    "react-native-gesture-handler": "~2.33.0",
+    "react-native-gesture-handler": "~3.5.0",
     "react-native-keyboard-aware-scroll-view": "^0.9.5",
     "react-native-reanimated": "~4.8.0",
     "react-native-responsive-fontsize": "^0.5.1",
