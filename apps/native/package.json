@@ -37,7 +37,7 @@
     "react-native-worklets": "0.15.0"
   },
   "devDependencies": {
-    "@babel/core": "7.29.21",
+    "@babel/core": "8.1.9",
     "@types/jest": "29.5.14",
     "@types/react": "19.3.4",
     "@types/react-test-renderer": "19.3.1",
