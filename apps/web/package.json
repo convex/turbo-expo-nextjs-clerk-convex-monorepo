@@ -36,6 +36,6 @@
     "eslint-config-next": "16.5.3",
     "postcss": "8.5.35",
     "tailwindcss": "4.3.5",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   }
 }
