@@ -200,8 +200,8 @@ importers:
         specifier: ^1.35.1
         version: 1.52.0(@clerk/clerk-react@5.61.12(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@clerk/react@6.22.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(bufferutil@4.3.0)(react@19.3.1)(utf-8-validate@6.2.0)
       openai:
-        specifier: ^6.34.0
-        version: 6.49.0(ws@8.23.4(bufferutil@4.3.0)(utf-8-validate@6.2.0))(zod@4.3.6)
+        specifier: ^7.0.0
+        version: 7.82.1(ws@8.23.4(bufferutil@4.3.0)(utf-8-validate@6.2.0))(zod@4.3.6)
     devDependencies:
       typescript:
         specifier: 6.0.3
@@ -6195,13 +6195,16 @@ packages:
     resolution: {integrity: sha512-7x81NCL719oNbsq/3mh+hVrAWmFuEYUqrq/Iw3kUzH8ReypT9QQ0BLoJS7/G9k6N81XjW4qHWtjWwe/9eLy1EQ==}
     engines: {node: '>=12'}
 
-  openai@6.49.0:
-    resolution: {integrity: sha512-aYCc0C6L864eR6WSYIwQGyXriw/nIyZx0ObvhzOEVuk0zoBDpynjSbrionWI7q65B5H8jJX0DXR9snEzM6bfPg==}
+  openai@7.82.1:
+    resolution: {integrity: sha512-wp8iUrN4FgrT591fiB1LRBJ8DA30R3cO2CfCpBoARePYtbtVz4u3jTTqY7q5FRdC2w/ZK8fpRPDBn2ZhjfOEtA==}
+    engines: {node: '>=22.0.0'}
     peerDependencies:
       '@aws-sdk/credential-provider-node': '>=3.972.0 <4'
       '@smithy/hash-node': '>=4.3.0 <5'
       '@smithy/signature-v4': '>=5.4.0 <6'
-      ws: ^8.18.0
+      google-auth-library: '>=9.15.1 <12'
+      undici: '>=5 <9'
+      ws: ^8.21.0
       zod: ^3.25 || ^4.0
     peerDependenciesMeta:
       '@aws-sdk/credential-provider-node':
@@ -6209,6 +6212,10 @@ packages:
       '@smithy/hash-node':
         optional: true
       '@smithy/signature-v4':
+        optional: true
+      google-auth-library:
+        optional: true
+      undici:
         optional: true
       ws:
         optional: true
@@ -15116,7 +15123,7 @@ snapshots:
       is-docker: 2.2.1
       is-wsl: 2.2.0
 
-  openai@6.49.0(ws@8.23.4(bufferutil@4.3.0)(utf-8-validate@6.2.0))(zod@4.3.6):
+  openai@7.82.1(ws@8.23.4(bufferutil@4.3.0)(utf-8-validate@6.2.0))(zod@4.3.6):
     optionalDependencies:
       ws: 8.23.4(bufferutil@4.3.0)(utf-8-validate@6.2.0)
       zod: 4.3.6
